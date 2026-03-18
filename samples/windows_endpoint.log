@@ -1,0 +1,25 @@
+EventID=4688 ProcessId=0x1234 User=CORP\jsmith CommandLine="C:\Users\jsmith\AppData\Local\Temp\update_checker.exe --config C:\Users\jsmith\Documents\settings.xml"
+IpAddress=192.168.10.45 IpPort=49823 ComputerName=LAPTOP-ABC123.corp.internal
+ParentProcessName=explorer.exe SubjectUserName=jsmith SubjectDomainName=CORP
+TargetUserName=admin.jsmith TargetDomainName=CORP
+
+EventID=4624 LogonType=3 SubjectUserName=svc_backup SubjectDomainName=CORP
+IpAddress=10.20.30.100 WorkstationName=SRV-BACKUP01.corp.internal
+TargetUserName=svc_backup TargetDomainName=CORP
+
+EventID=4688 User=CORP\mwilson CommandLine="powershell.exe -ExecutionPolicy Bypass -File C:\Users\mwilson\scripts\collect_logs.ps1"
+IpAddress=172.16.5.22 ComputerName=WS-DEV042.corp.internal
+SourceAddress=172.16.5.22 DestAddress=10.0.0.50 DestPort=443
+
+EventID=4720 TargetUserName=temp_contractor1 SubjectUserName=admin.jsmith SubjectDomainName=CORP
+HomeDirectory=\\FILESVR01\users$\temp_contractor1 HomePath=\Users\temp_contractor1
+ProfilePath=\\FILESVR01\profiles$\temp_contractor1
+
+Alert: Suspicious process chain detected
+  Process: C:\Users\jsmith\Downloads\invoice_march2024.exe
+  SHA256: a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2
+  Parent: cmd.exe
+  User: CORP\jsmith
+  Machine: LAPTOP-ABC123.corp.internal (192.168.10.45)
+  Contacted: malware-c2.evil.com:8443
+  Session: f8a3b7c2-1234-5678-9abc-def012345678

@@ -1,0 +1,20 @@
+192.168.1.50 - bob.jones [17/Mar/2026:10:15:32 +0000] "GET /api/v1/users/bob.jones/profile HTTP/1.1" 200 1523 "https://portal.acmecorp.com/dashboard" "Mozilla/5.0"
+10.0.0.25 - alice.chen [17/Mar/2026:10:15:33 +0000] "POST /api/v1/auth/login HTTP/1.1" 200 842 "-" "Python-urllib/3.9"
+192.168.1.51 - bob.jones [17/Mar/2026:10:15:45 +0000] "GET /admin/users?search=alice.chen@acmecorp.com HTTP/1.1" 403 215 "-" "Mozilla/5.0"
+10.0.0.30 - - [17/Mar/2026:10:16:01 +0000] "GET /api/v1/reports/export?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U HTTP/1.1" 200 98234 "-" "curl/7.81.0"
+
+Authorization: Bearer sk-proj-abc123xyz789longTokenhere000111222333444555666
+Cookie: session_id=s%3A7f8c3a2b-4d5e-6f7a-8b9c-0d1e2f3a4b5c.signature123; JSESSIONID=ABC123DEF456GHI789; csrf_token=xK9mN2pL7qR3sT5vW8xY1zA4bC6dE8fG0hI2jK4
+
+X-Forwarded-For: 203.0.113.42
+X-Real-IP: 203.0.113.42
+Host: api.acmecorp.com
+Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQxMjM=
+
+SMTP Log:
+  From: ceo@acmecorp.com
+  To: finance@acmecorp.com
+  Reply-To: ceo@acmecorp.com
+  Subject: Urgent Wire Transfer
+  X-Originating-IP: 198.51.100.77
+  Message-ID: <a1b2c3d4-e5f6-7890-abcd-ef1234567890@mail.acmecorp.com>
